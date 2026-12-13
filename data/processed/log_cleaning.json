@@ -1,0 +1,18 @@
+{
+  "baris_awal": 1491,
+  "duplikat_dibuang": 15,
+  "tanpa_id_atau_waktu": 0,
+  "koordinat_tidak_valid_baris": 13,
+  "baris_dibuang_tanpa_koordinat_sama_sekali": 0,
+  "kunjungan_negatif_jadi_NaN": 3,
+  "rating_di_luar_1_5_jadi_NaN": 4,
+  "kunjungan_kosong": 10,
+  "baris_akhir": 1476,
+  "crs_wilayah": "EPSG:4326",
+  "tipe_geometri": [
+    "Polygon"
+  ],
+  "kode_unik": true,
+  "wilayah_valid": true,
+  "pasangan_polygon_overlap": 0
+}
